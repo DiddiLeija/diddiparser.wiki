@@ -13,6 +13,9 @@ pyrun('print("Hello from DiddiScript")');
 - Interpreter: [**"DiddiParser"**](http://github.com/diddileija/diddiparser), written on pure Python
 - First release: [1.0.0](http://pypi.org/project/diddiparser/1.0.0)
 - Latest release: [1.0.0](http://pypi.org/project/diddiparser)
+- Common uses:
+  - _Ramz Editions_ products (comming soon!)
+  - Run code or shell calls easier
 
 ## Language History
 
