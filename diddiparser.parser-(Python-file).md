@@ -14,9 +14,15 @@ This object handles simple DiddiScript files. Refer to the [related wiki](http:/
 
 Handler for DiddiScript [setup files](http://github.com/diddileija/diddiparser/wiki/Setup-File-(DiddiScript)). It is a subclass of `DiddiScriptSetupFile()`, and has the same attributes plus some specific methods and attributes. Refer to its [own page](http://github.com/diddileija/diddiparser/wiki/DiddiScriptSetup-(Python-object)) for more information.
 
-#### · _function_ `diddiparser.main.demo()`
+#### · _function_ `diddiparser.parser.demo()`
 
 Demo function. It runs a simple demo and returns an output.
+
+#### · _function_ `diddiparser.parser.stringToScript()`
+
+A function that can replace `io.open` for the parameter _func_ \(on [`DiddiScriptFile.__init__()`](http://github.com/diddileija/diddiparser/wiki/DiddiScriptFile-(Python-object))\) when you are using a local string instead of a file. The string must be placed on _pathname_
+
+_New since version 1.1.0._
 
 #### · _list_ `diddiparser.parser.KNOWN_FUNCS`
 
