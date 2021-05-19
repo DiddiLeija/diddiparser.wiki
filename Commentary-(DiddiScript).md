@@ -1,4 +1,4 @@
-# Comments on DiddiScript
+# Commentaries on DiddiScript
 
 Like in most of the languages, DiddiScript allows us to generate commentaries that will be ignored by the interpreter. They are mentioned on [GRAMMAR.md](http://github.com/diddileija/diddiparser/blob/main/GRAMMAR.md). There are, at least, 2 types of commentaries:
 
