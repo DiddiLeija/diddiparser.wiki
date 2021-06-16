@@ -42,10 +42,6 @@ You can use it on `try/except` blocks to be more specific on your exception hand
 
 Subclass of `DiddiScriptError`. It is raised when [`DiddiScriptFile()`](http://github.com/diddileija/diddiparser/wiki/DiddiScriptFile-(Python-object)) doesn't recognize the file extension.
 
-**NOTE:** This exception name could change in the future.
-
 #### _exception_ `diddiparser.parser.SuffixWarning`
 
 Subclass of `UserWarning`. It is used by [`DiddiScriptFile()`](http://github.com/diddileija/diddiparser/wiki/DiddiScriptFile-(Python-object)) when `adapt` is set as True.
-
-**NOTE:** This exception name could change in the future.
