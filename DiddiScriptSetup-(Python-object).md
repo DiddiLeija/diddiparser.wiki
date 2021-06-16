@@ -2,7 +2,7 @@
 
 It is a subclass of **[`DiddiScriptFile()`](https://github.com/diddileija/diddiparser/wiki/DiddiScriptFile-(Python-object))**, and inherited most of the attributes. But also includes these unique arguments:
 
-## `DiddiScriptSetup.__init__(self, pathname, func=io.open, ...)` - modified
+## `DiddiScriptSetup.__init__(self, pathname, func=io.open, ...)` (modified)
 
 Constructor. It uses `DiddiScriptFile.__init__` and also tries to extract the setup arguments. It can raise `DiddiScriptError` if something does not match.
 
