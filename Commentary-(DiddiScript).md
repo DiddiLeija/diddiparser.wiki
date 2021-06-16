@@ -21,11 +21,12 @@ They are inspired on the C/C++ block comments:
 
 ```cpp
 /*
-  This is a block comment
+  This is a C++ block comment
   It works fine... DiddiScript wanted 
   to implement it, too.
 */
 
+#include <stdio.h>
 anyCode();
 ```
 
@@ -34,7 +35,8 @@ DiddiScript uses a similar sketch for block commentaries:
 ```
 /*
   DiddiScript block commentary example
-  Tell the people that we are making a Python
+
+  Tells the people that we are making a Python
   execution from DiddiScript.
 */
 
