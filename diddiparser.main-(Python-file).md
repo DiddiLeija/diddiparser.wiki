@@ -21,3 +21,29 @@ Because of the special attributes of each option, some of them cannot be defined
 
 - `[FILE]` and `--demo`: You can only run **one or another.**
 - `--is-setup` and `--demo`: **`--is-setup` requires a `[FILE]`**, which is **uncompatible with `--demo`**.
+
+## Usage
+
+- To run a simple DiddiScript file:
+
+```
+diddiparser ramz.diddi # ramz.diddi is just an example
+```
+
+- To run a DiddiScript file with the setup mode:
+
+```
+diddiparser -s ramz.diddi
+```
+
+- To run the demo:
+
+```
+diddiparser --demo | diddiparser -d
+```
+
+- To view the version of DiddiParser:
+
+```
+diddiparser --version | diddiparser -v
+```
