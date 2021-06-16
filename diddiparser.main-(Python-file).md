@@ -4,9 +4,13 @@ This is the file for the command-line interface, \(this includes the console scr
 
 ## Contents
 
+#### _function_ `diddiparser.main.get_parser()`
+
+Get the command-line parser used by `diddiparser.main.main()`. It uses the Python module **[`argparse`](http://docs.python.org/3.8/library/argparse.html)** to extract the options.
+
 #### _function_ `diddiparser.main.main()`
 
-Main function for the command-line interface. It uses the Python module **[`argparse`](http://docs.python.org/3.8/library/argparse.html)** to extract the options. It has the following options:
+Main function for the command-line interface. It gets the parser from `diddiparser.main.get_parser()`. It has the following options:
 
 - `[FILE]`: The file to be parsed.
 - `-d | --demo`: Option to play the demo file.
