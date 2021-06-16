@@ -21,7 +21,8 @@ pyrun('print("Hello from DiddiScript")');
 
 **"DiddiScript"** is the name of a workflow controller for **`Ramz Editions` Products** \(those created by @DiddiLeija and friends\). They will be released on the future, you will see. But the language was created before to ensure a good environment for running them. 
 
-[**"DiddiParser"**](http://github.com/diddileija/diddiparser) is the interpreter for DiddiScript. On May 14, 2021, the first public release [1.0.0](http://pypi.org/project/diddiparser/1.0.0) was launched. It also implemented functions to run Python code and native shell calls \(with the Python function `subprocess.run()`\). It used a pure Python package for interpreting. Then, it started to read DiddiScript setup files (a special type of DiddiScript to label Ramz Editions Products).
+[**"DiddiParser"**](http://github.com/diddileija/diddiparser) is the interpreter for DiddiScript. On May 14, 2021, the first public release [1.0.0](http://pypi.org/project/diddiparser/1.0.0) was launched. It also implemented functions to run Python code and native shell calls \(with the Python function `subprocess.run()`\). It used a pure Python package for interpreting. Then, it started to read DiddiScript setup files (a special type of DiddiScript to label Ramz Editions Products). For the **1.1.1 release**, they wanted to enhance the DiddiScript parsing, like the commentary parsing,
+the console script handling, etc.
 
 ## Grammar
 
