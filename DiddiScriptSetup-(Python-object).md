@@ -1,6 +1,6 @@
 # The `diddiparser.parser.DiddiScriptSetup()` object
 
-It is a subclass of **[`DiddiScriptFile()`](https://github.com/diddileija/diddiparser/wiki/DiddiScriptFile-(Python-object))**, and inherited most of the attributes. But also includes these unique arguments:
+It is a subclass of **[`DiddiScriptFile()`](https://github.com/diddileija/diddiparser/wiki/DiddiScriptFile-(Python-object))**, and inherited most of the attributes. But also includes these unique attributes:
 
 ## `DiddiScriptSetup.__init__(self, pathname, func=io.open, ...)` (modified)
 
