@@ -4,7 +4,8 @@ DiddiScript functions are the most common command on this language. They are sim
 
 ## General description
 
-Functions are predefined, you only can't define new functions **(by now, of course :smile:. Maybe they will be able to be defined in the future)**. They almost have a specified argument like this:
+There are some standard functions, but you can define your own functions using a [`diddi_extensions.py`]
+(http://github.com/DiddiLeija/text_formatter/wiki/Extensions-file):
 
 ```
 openfile("C:/Users/DiddiLeija/Documents/diddi-icon.gif"); !# The filename is the parameter
