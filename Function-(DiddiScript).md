@@ -4,8 +4,8 @@ DiddiScript functions are the most common command on this language. They are sim
 
 ## General description
 
-There are some standard functions, but you can define your own functions using a [`diddi_extensions.py`]
-(http://github.com/DiddiLeija/text_formatter/wiki/Extensions-file):
+There are some standard functions, but you can define your own functions using a
+[`diddi_extensions.py`](http://github.com/DiddiLeija/text_formatter/wiki/Extensions-file). The funnctions need a text argument, like this:
 
 ```
 openfile("C:/Users/DiddiLeija/Documents/diddi-icon.gif"); !# The filename is the parameter
