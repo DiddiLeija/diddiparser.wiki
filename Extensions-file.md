@@ -1,6 +1,6 @@
 # DiddiParser extensions file
 
-These files (`diddi_extensions.py`) lets us to define new functions to use on the standard DiddiScript code.
+These files (named `diddi_extensions.py`) lets us to define new functions to use on the standard DiddiScript code.
 
 ## Scheme
 
@@ -19,18 +19,18 @@ define_func("echo", my_function)
 
 ## Usage
 
-On the example, we are defining an `echo` function that runs the Python `print()`. After that, we can have a simple DiddiScript file:
+On the above example, we are defining an `echo` function that runs the Python `print()`. After that, we can have a simple DiddiScript file:
 
 ```
 !# Sample code of DiddiScript
 
-echo("hello world!")
+echo("hello world!");
 ```
 
 Then, we run on the console:
 
 ```
-diddiparser example.diddi --extensions=diddi_extensions.py
+diddiparser example.diddi --use-extensions
 ```
 
 And we finally get:
