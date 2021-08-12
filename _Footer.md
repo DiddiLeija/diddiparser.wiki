@@ -1,1 +1,1 @@
-[diddiparser](http://github.com/diddileija/diddiparser) wiki by @DiddiLeija
+[diddiparser](http://github.com/diddileija/diddiparser) official wiki, written by [@DiddiLeija](http://github.com/DiddiLeija)
