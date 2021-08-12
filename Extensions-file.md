@@ -1,6 +1,6 @@
-# DiddiParser extensions file
+# DiddiParser extensions file (`diddi_extensions.py`)
 
-These files (named `diddi_extensions.py`) lets us to define new functions to use on the standard DiddiScript code.
+These files (formerly named `diddi_extensions.py`) lets us to define new functions to use on the standard DiddiScript code.
 
 ## Scheme
 
