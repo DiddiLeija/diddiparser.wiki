@@ -26,17 +26,15 @@ View [its own page](https://github.com/DiddiLeija/diddiparser/wiki/stringToScrip
 
 _New since version 1.1.0._
 
-#### _list_ `diddiparser.parser.KNOWN_FUNCS`
+#### _function_ `diddiparser.parser.define_func()`
 
-A list containing all the defined functions. It will be used by `DiddiScriptFile.runfile()`.
+Add a Python function to the DiddiScript known functions.
 
-:warning: **WARNING:** Please don't modify this variable. Doing it can damage all the `DiddiScriptFile`/`DiddiScriptSetup` functions.
+_New since 1.2.1._
 
 #### _exception_ `diddiparser.parser.DiddiScriptError`
 
 The most common exception used by the objects on this file. It is a subclass of `SyntaxError`. 
-
-You can use it on `try/except` blocks to be more specific on your exception handling.
 
 #### _exception_ `diddiparser.parser.SuffixError`
 
