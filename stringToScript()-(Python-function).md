@@ -10,7 +10,7 @@ This function, added at version 1.1.0, gives the availability to convert a large
 # and the new function "stringToScript"
 from diddiparser.parser import *
 
-# create a docstring
+# create a string
 scr = """
 !# any kind of valid DiddiScript sequence.
 openfile('any/path/name/to/open.data');
@@ -20,8 +20,8 @@ pyrun('print("Done!")');
 # use "DiddiScriptFile", but replacing the "func"
 # with "stringToScript":
 
-file = DiddiScriptFile(scr,                # use the docstring, not as a filename
-                       func=stringToScript # instead of io.open, use stringToScript
+file = DiddiScriptFile(scr,                 # use the docstring, not as a filename
+                       func=stringToScript  # instead of io.open, use stringToScript
                        )
 ```
 
